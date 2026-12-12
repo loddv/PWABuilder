@@ -14,7 +14,7 @@
     "dev:rollup": "rollup -c -w"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.0",
+    "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-plugin-rss": "^1.1.2",
     "@11ty/eleventy-plugin-syntaxhighlight": "^4.0.0",
     "@rollup/plugin-replace": "^4.0.0",
@@ -28,7 +28,7 @@
     "postcss-import": "^14.1.0",
     "postcss-nested": "^5.0.6",
     "prettier": "^2.6.2",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.4",
     "rollup": "^2.75.6",
     "rollup-plugin-postcss": "^4.0.2",
     "rollup-plugin-svg": "^2.0.0",
